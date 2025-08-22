@@ -2,7 +2,7 @@
 //  SceneDelegate.swift
 //  NewDate
 //
-//  Created by Allan Auezkhan on 03.04.2025.
+//  Created by Allan Auezkhan on 22.08.2025.
 //
 
 import UIKit

@@ -7,53 +7,53 @@
 	objects = {
 
 /* Begin PBXContainerItemProxy section */
-		2C1210962D9F034000F3A15C /* PBXContainerItemProxy */ = {
+		2CF241B42E58B54B007E6F7A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 2C1210772D9F033F00F3A15C /* Project object */;
+			containerPortal = 2CF241952E58B549007E6F7A /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 2C12107E2D9F033F00F3A15C;
+			remoteGlobalIDString = 2CF2419C2E58B549007E6F7A;
 			remoteInfo = NewDate;
 		};
-		2C1210A02D9F034000F3A15C /* PBXContainerItemProxy */ = {
+		2CF241BE2E58B54B007E6F7A /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 2C1210772D9F033F00F3A15C /* Project object */;
+			containerPortal = 2CF241952E58B549007E6F7A /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 2C12107E2D9F033F00F3A15C;
+			remoteGlobalIDString = 2CF2419C2E58B549007E6F7A;
 			remoteInfo = NewDate;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		2C12107F2D9F033F00F3A15C /* NewDate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewDate.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		2C1210952D9F034000F3A15C /* NewDateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewDateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		2C12109F2D9F034000F3A15C /* NewDateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewDateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CF2419D2E58B549007E6F7A /* NewDate.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NewDate.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CF241B32E58B54B007E6F7A /* NewDateTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewDateTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		2CF241BD2E58B54B007E6F7A /* NewDateUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NewDateUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		2C1210A72D9F034000F3A15C /* Exceptions for "NewDate" folder in "NewDate" target */ = {
+		2CF241C52E58B54B007E6F7A /* Exceptions for "NewDate" folder in "NewDate" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 2C12107E2D9F033F00F3A15C /* NewDate */;
+			target = 2CF2419C2E58B549007E6F7A /* NewDate */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		2C1210812D9F033F00F3A15C /* NewDate */ = {
+		2CF2419F2E58B549007E6F7A /* NewDate */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				2C1210A72D9F034000F3A15C /* Exceptions for "NewDate" folder in "NewDate" target */,
+				2CF241C52E58B54B007E6F7A /* Exceptions for "NewDate" folder in "NewDate" target */,
 			);
 			path = NewDate;
 			sourceTree = "<group>";
 		};
-		2C1210982D9F034000F3A15C /* NewDateTests */ = {
+		2CF241B62E58B54B007E6F7A /* NewDateTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NewDateTests;
 			sourceTree = "<group>";
 		};
-		2C1210A22D9F034000F3A15C /* NewDateUITests */ = {
+		2CF241C02E58B54B007E6F7A /* NewDateUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = NewDateUITests;
 			sourceTree = "<group>";
@@ -61,21 +61,21 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		2C12107C2D9F033F00F3A15C /* Frameworks */ = {
+		2CF2419A2E58B549007E6F7A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C1210922D9F034000F3A15C /* Frameworks */ = {
+		2CF241B02E58B54B007E6F7A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C12109C2D9F034000F3A15C /* Frameworks */ = {
+		2CF241BA2E58B54B007E6F7A /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -85,22 +85,22 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		2C1210762D9F033F00F3A15C = {
+		2CF241942E58B549007E6F7A = {
 			isa = PBXGroup;
 			children = (
-				2C1210812D9F033F00F3A15C /* NewDate */,
-				2C1210982D9F034000F3A15C /* NewDateTests */,
-				2C1210A22D9F034000F3A15C /* NewDateUITests */,
-				2C1210802D9F033F00F3A15C /* Products */,
+				2CF2419F2E58B549007E6F7A /* NewDate */,
+				2CF241B62E58B54B007E6F7A /* NewDateTests */,
+				2CF241C02E58B54B007E6F7A /* NewDateUITests */,
+				2CF2419E2E58B549007E6F7A /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		2C1210802D9F033F00F3A15C /* Products */ = {
+		2CF2419E2E58B549007E6F7A /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				2C12107F2D9F033F00F3A15C /* NewDate.app */,
-				2C1210952D9F034000F3A15C /* NewDateTests.xctest */,
-				2C12109F2D9F034000F3A15C /* NewDateUITests.xctest */,
+				2CF2419D2E58B549007E6F7A /* NewDate.app */,
+				2CF241B32E58B54B007E6F7A /* NewDateTests.xctest */,
+				2CF241BD2E58B54B007E6F7A /* NewDateUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -108,134 +108,134 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		2C12107E2D9F033F00F3A15C /* NewDate */ = {
+		2CF2419C2E58B549007E6F7A /* NewDate */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2C1210A82D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDate" */;
+			buildConfigurationList = 2CF241C62E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDate" */;
 			buildPhases = (
-				2C12107B2D9F033F00F3A15C /* Sources */,
-				2C12107C2D9F033F00F3A15C /* Frameworks */,
-				2C12107D2D9F033F00F3A15C /* Resources */,
+				2CF241992E58B549007E6F7A /* Sources */,
+				2CF2419A2E58B549007E6F7A /* Frameworks */,
+				2CF2419B2E58B549007E6F7A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				2C1210812D9F033F00F3A15C /* NewDate */,
+				2CF2419F2E58B549007E6F7A /* NewDate */,
 			);
 			name = NewDate;
 			packageProductDependencies = (
 			);
 			productName = NewDate;
-			productReference = 2C12107F2D9F033F00F3A15C /* NewDate.app */;
+			productReference = 2CF2419D2E58B549007E6F7A /* NewDate.app */;
 			productType = "com.apple.product-type.application";
 		};
-		2C1210942D9F034000F3A15C /* NewDateTests */ = {
+		2CF241B22E58B54B007E6F7A /* NewDateTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2C1210AD2D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDateTests" */;
+			buildConfigurationList = 2CF241CB2E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDateTests" */;
 			buildPhases = (
-				2C1210912D9F034000F3A15C /* Sources */,
-				2C1210922D9F034000F3A15C /* Frameworks */,
-				2C1210932D9F034000F3A15C /* Resources */,
+				2CF241AF2E58B54B007E6F7A /* Sources */,
+				2CF241B02E58B54B007E6F7A /* Frameworks */,
+				2CF241B12E58B54B007E6F7A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				2C1210972D9F034000F3A15C /* PBXTargetDependency */,
+				2CF241B52E58B54B007E6F7A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				2C1210982D9F034000F3A15C /* NewDateTests */,
+				2CF241B62E58B54B007E6F7A /* NewDateTests */,
 			);
 			name = NewDateTests;
 			packageProductDependencies = (
 			);
 			productName = NewDateTests;
-			productReference = 2C1210952D9F034000F3A15C /* NewDateTests.xctest */;
+			productReference = 2CF241B32E58B54B007E6F7A /* NewDateTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		2C12109E2D9F034000F3A15C /* NewDateUITests */ = {
+		2CF241BC2E58B54B007E6F7A /* NewDateUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 2C1210B02D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDateUITests" */;
+			buildConfigurationList = 2CF241CE2E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDateUITests" */;
 			buildPhases = (
-				2C12109B2D9F034000F3A15C /* Sources */,
-				2C12109C2D9F034000F3A15C /* Frameworks */,
-				2C12109D2D9F034000F3A15C /* Resources */,
+				2CF241B92E58B54B007E6F7A /* Sources */,
+				2CF241BA2E58B54B007E6F7A /* Frameworks */,
+				2CF241BB2E58B54B007E6F7A /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				2C1210A12D9F034000F3A15C /* PBXTargetDependency */,
+				2CF241BF2E58B54B007E6F7A /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				2C1210A22D9F034000F3A15C /* NewDateUITests */,
+				2CF241C02E58B54B007E6F7A /* NewDateUITests */,
 			);
 			name = NewDateUITests;
 			packageProductDependencies = (
 			);
 			productName = NewDateUITests;
-			productReference = 2C12109F2D9F034000F3A15C /* NewDateUITests.xctest */;
+			productReference = 2CF241BD2E58B54B007E6F7A /* NewDateUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		2C1210772D9F033F00F3A15C /* Project object */ = {
+		2CF241952E58B549007E6F7A /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
-				LastSwiftUpdateCheck = 1620;
-				LastUpgradeCheck = 1620;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
 				TargetAttributes = {
-					2C12107E2D9F033F00F3A15C = {
-						CreatedOnToolsVersion = 16.2;
+					2CF2419C2E58B549007E6F7A = {
+						CreatedOnToolsVersion = 16.3;
 					};
-					2C1210942D9F034000F3A15C = {
-						CreatedOnToolsVersion = 16.2;
-						TestTargetID = 2C12107E2D9F033F00F3A15C;
+					2CF241B22E58B54B007E6F7A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2CF2419C2E58B549007E6F7A;
 					};
-					2C12109E2D9F034000F3A15C = {
-						CreatedOnToolsVersion = 16.2;
-						TestTargetID = 2C12107E2D9F033F00F3A15C;
+					2CF241BC2E58B54B007E6F7A = {
+						CreatedOnToolsVersion = 16.3;
+						TestTargetID = 2CF2419C2E58B549007E6F7A;
 					};
 				};
 			};
-			buildConfigurationList = 2C12107A2D9F033F00F3A15C /* Build configuration list for PBXProject "NewDate" */;
+			buildConfigurationList = 2CF241982E58B549007E6F7A /* Build configuration list for PBXProject "NewDate" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
 				Base,
 			);
-			mainGroup = 2C1210762D9F033F00F3A15C;
+			mainGroup = 2CF241942E58B549007E6F7A;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 2C1210802D9F033F00F3A15C /* Products */;
+			productRefGroup = 2CF2419E2E58B549007E6F7A /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				2C12107E2D9F033F00F3A15C /* NewDate */,
-				2C1210942D9F034000F3A15C /* NewDateTests */,
-				2C12109E2D9F034000F3A15C /* NewDateUITests */,
+				2CF2419C2E58B549007E6F7A /* NewDate */,
+				2CF241B22E58B54B007E6F7A /* NewDateTests */,
+				2CF241BC2E58B54B007E6F7A /* NewDateUITests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2C12107D2D9F033F00F3A15C /* Resources */ = {
+		2CF2419B2E58B549007E6F7A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C1210932D9F034000F3A15C /* Resources */ = {
+		2CF241B12E58B54B007E6F7A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C12109D2D9F034000F3A15C /* Resources */ = {
+		2CF241BB2E58B54B007E6F7A /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -245,21 +245,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		2C12107B2D9F033F00F3A15C /* Sources */ = {
+		2CF241992E58B549007E6F7A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C1210912D9F034000F3A15C /* Sources */ = {
+		2CF241AF2E58B54B007E6F7A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		2C12109B2D9F034000F3A15C /* Sources */ = {
+		2CF241B92E58B54B007E6F7A /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -269,20 +269,20 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		2C1210972D9F034000F3A15C /* PBXTargetDependency */ = {
+		2CF241B52E58B54B007E6F7A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 2C12107E2D9F033F00F3A15C /* NewDate */;
-			targetProxy = 2C1210962D9F034000F3A15C /* PBXContainerItemProxy */;
+			target = 2CF2419C2E58B549007E6F7A /* NewDate */;
+			targetProxy = 2CF241B42E58B54B007E6F7A /* PBXContainerItemProxy */;
 		};
-		2C1210A12D9F034000F3A15C /* PBXTargetDependency */ = {
+		2CF241BF2E58B54B007E6F7A /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 2C12107E2D9F033F00F3A15C /* NewDate */;
-			targetProxy = 2C1210A02D9F034000F3A15C /* PBXContainerItemProxy */;
+			target = 2CF2419C2E58B549007E6F7A /* NewDate */;
+			targetProxy = 2CF241BE2E58B54B007E6F7A /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		2C1210A92D9F034000F3A15C /* Debug */ = {
+		2CF241C72E58B54B007E6F7A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -309,7 +309,7 @@
 			};
 			name = Debug;
 		};
-		2C1210AA2D9F034000F3A15C /* Release */ = {
+		2CF241C82E58B54B007E6F7A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -336,7 +336,7 @@
 			};
 			name = Release;
 		};
-		2C1210AB2D9F034000F3A15C /* Debug */ = {
+		2CF241C92E58B54B007E6F7A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -388,7 +388,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
@@ -399,7 +399,7 @@
 			};
 			name = Debug;
 		};
-		2C1210AC2D9F034000F3A15C /* Release */ = {
+		2CF241CA2E58B54B007E6F7A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -445,7 +445,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
@@ -455,14 +455,14 @@
 			};
 			name = Release;
 		};
-		2C1210AE2D9F034000F3A15C /* Debug */ = {
+		2CF241CC2E58B54B007E6F7A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.NewDateTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -473,14 +473,14 @@
 			};
 			name = Debug;
 		};
-		2C1210AF2D9F034000F3A15C /* Release */ = {
+		2CF241CD2E58B54B007E6F7A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 18.2;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.4;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = kz.mobydev.NewDateTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -491,7 +491,7 @@
 			};
 			name = Release;
 		};
-		2C1210B12D9F034000F3A15C /* Debug */ = {
+		2CF241CF2E58B54B007E6F7A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -507,7 +507,7 @@
 			};
 			name = Debug;
 		};
-		2C1210B22D9F034000F3A15C /* Release */ = {
+		2CF241D02E58B54B007E6F7A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
@@ -526,43 +526,43 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		2C12107A2D9F033F00F3A15C /* Build configuration list for PBXProject "NewDate" */ = {
+		2CF241982E58B549007E6F7A /* Build configuration list for PBXProject "NewDate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C1210AB2D9F034000F3A15C /* Debug */,
-				2C1210AC2D9F034000F3A15C /* Release */,
+				2CF241C92E58B54B007E6F7A /* Debug */,
+				2CF241CA2E58B54B007E6F7A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2C1210A82D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDate" */ = {
+		2CF241C62E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDate" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C1210A92D9F034000F3A15C /* Debug */,
-				2C1210AA2D9F034000F3A15C /* Release */,
+				2CF241C72E58B54B007E6F7A /* Debug */,
+				2CF241C82E58B54B007E6F7A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2C1210AD2D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDateTests" */ = {
+		2CF241CB2E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDateTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C1210AE2D9F034000F3A15C /* Debug */,
-				2C1210AF2D9F034000F3A15C /* Release */,
+				2CF241CC2E58B54B007E6F7A /* Debug */,
+				2CF241CD2E58B54B007E6F7A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		2C1210B02D9F034000F3A15C /* Build configuration list for PBXNativeTarget "NewDateUITests" */ = {
+		2CF241CE2E58B54B007E6F7A /* Build configuration list for PBXNativeTarget "NewDateUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				2C1210B12D9F034000F3A15C /* Debug */,
-				2C1210B22D9F034000F3A15C /* Release */,
+				2CF241CF2E58B54B007E6F7A /* Debug */,
+				2CF241D02E58B54B007E6F7A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 2C1210772D9F033F00F3A15C /* Project object */;
+	rootObject = 2CF241952E58B549007E6F7A /* Project object */;
 }
