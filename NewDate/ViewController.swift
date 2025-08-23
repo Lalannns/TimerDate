@@ -18,7 +18,7 @@ class ViewController: UIViewController {
     override func prepare(for segue: UIStoryboardSegue, sender: Any?) {
         if segue.identifier == "SecondVC"{
             if let vc = segue.destination as? SecondViewController{
-                vc.text = textField.text!
+                vc.time = Int(textField.text!) ?? 0 
             }
         }
     }

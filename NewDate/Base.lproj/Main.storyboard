@@ -68,18 +68,43 @@
                                 <nil key="textColor"/>
                                 <nil key="highlightedColor"/>
                             </label>
+                            <toolbar opaque="NO" clearsContextBeforeDrawing="NO" contentMode="scaleToFill" fixedFrame="YES" translatesAutoresizingMaskIntoConstraints="NO" id="1Xb-Er-4BF">
+                                <rect key="frame" x="0.0" y="776" width="393" height="44"/>
+                                <autoresizingMask key="autoresizingMask" widthSizable="YES" flexibleMinY="YES"/>
+                                <items>
+                                    <barButtonItem title="Item" image="restart.circle" catalog="system" id="gw0-l7-i7i">
+                                        <connections>
+                                            <action selector="restartTimer:" destination="dDN-jv-QF5" id="9D8-aO-QH3"/>
+                                        </connections>
+                                    </barButtonItem>
+                                    <barButtonItem width="308" style="plain" systemItem="fixedSpace" id="ve0-0e-SRO"/>
+                                    <barButtonItem image="pause.circle" catalog="system" id="vPZ-9h-Avu">
+                                        <connections>
+                                            <action selector="stopTimer:" destination="dDN-jv-QF5" id="0IE-U8-i7W"/>
+                                        </connections>
+                                    </barButtonItem>
+                                </items>
+                            </toolbar>
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="wRs-6N-Xyy"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
-                    <navigationItem key="navigationItem" id="EpX-mp-gSK"/>
+                    <toolbarItems/>
+                    <navigationItem key="navigationItem" id="EpX-mp-gSK">
+                        <barButtonItem key="rightBarButtonItem" image="play.circle" catalog="system" id="TMa-mo-gKp">
+                            <connections>
+                                <action selector="startTimer:" destination="dDN-jv-QF5" id="2rk-tz-fOH"/>
+                            </connections>
+                        </barButtonItem>
+                    </navigationItem>
+                    <simulatedToolbarMetrics key="simulatedBottomBarMetrics"/>
                     <connections>
                         <outlet property="label" destination="xPo-Ha-D01" id="oHy-ko-rbZ"/>
                     </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="c4q-qh-bF8" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="1736.6412213740457" y="3.5211267605633805"/>
+            <point key="canvasLocation" x="1905" y="4"/>
         </scene>
         <!--View Controller-->
         <scene sceneID="ogD-OE-1z0">
@@ -117,6 +142,9 @@
         </scene>
     </scenes>
     <resources>
+        <image name="pause.circle" catalog="system" width="128" height="123"/>
+        <image name="play.circle" catalog="system" width="128" height="123"/>
+        <image name="restart.circle" catalog="system" width="128" height="123"/>
         <systemColor name="systemBackgroundColor">
             <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
         </systemColor>
